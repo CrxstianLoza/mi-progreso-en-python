@@ -1,0 +1,72 @@
+[
+    {
+        "brand": "Toyota",
+        "model": "Corolla",
+        "year": 2018,
+        "miles": 52300,
+        "price": 12900
+    },
+    {
+        "brand": "Honda",
+        "model": "Civic",
+        "year": 2017,
+        "miles": 68900,
+        "price": 11800
+    },
+    {
+        "brand": "Nissan",
+        "model": "Altima",
+        "year": 2019,
+        "miles": 40120,
+        "price": 13900
+    },
+    {
+        "brand": "Hyundai",
+        "model": "Elantra",
+        "year": 2020,
+        "miles": 31300,
+        "price": 14500
+    },
+    {
+        "brand": "Ford",
+        "model": "Focus",
+        "year": 2016,
+        "miles": 74200,
+        "price": 8900
+    },
+    {
+        "brand": "Chevrolet",
+        "model": "Cruze",
+        "year": 2018,
+        "miles": 51200,
+        "price": 9900
+    },
+    {
+        "brand": "Volkswagen",
+        "model": "Jetta",
+        "year": 2019,
+        "miles": 37800,
+        "price": 13950
+    },
+    {
+        "brand": "Kia",
+        "model": "Forte",
+        "year": 2017,
+        "miles": 64500,
+        "price": 9600
+    },
+    {
+        "brand": "Mazda",
+        "model": "3",
+        "year": 2020,
+        "miles": 28500,
+        "price": 15500
+    },
+    {
+        "brand": "Subaru",
+        "model": "Impreza",
+        "year": 2018,
+        "miles": 59800,
+        "price": 11200
+    }
+]
